@@ -49,7 +49,7 @@ Details in each group's [`design/*/DESIGN.md`](design/).
 ### Claude Code (via marketplace)
 
 ```bash
-claude /plugin marketplace add ddaanet/claude-plugins
+claude /plugin marketplace add ddaanet/plugins
 claude /plugin install ddaa@ddaanet             # English
 claude /plugin install ddaa-fr@ddaanet          # French
 claude /plugin install ddaa-handoff@ddaanet     # session wrap-up (EN)
@@ -154,7 +154,7 @@ Détails dans les [`design/*/DESIGN.md`](design/) de chaque groupe.
 ### Claude Code (via marketplace)
 
 ```bash
-claude /plugin marketplace add ddaanet/claude-plugins
+claude /plugin marketplace add ddaanet/plugins
 claude /plugin install ddaa@ddaanet             # anglais
 claude /plugin install ddaa-fr@ddaanet          # français
 claude /plugin install ddaa-handoff@ddaanet     # fin de session (EN)
