@@ -1,6 +1,6 @@
 {
   "name": "ddaa-handoff",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "description": "Resume-summary handoff (EN) — end-of-session summary to continue work in a new chat, delivered to Notion when available. Enable this OR the handoff plugin (local task snapshot), not both.",
   "author": {
     "name": "David Allouche",
