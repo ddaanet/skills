@@ -2,7 +2,7 @@
 
 ## Conventions
 
-- **Commits :** gitmoji, messages denses orientés "pourquoi pas quoi"
+- **Commits :** commencer par un préfixe conventional commit (`feat:`, `fix:`, `docs:` ...) sans emoji ; le hook gitmoji ajoute l'emoji. Messages denses orientés "pourquoi pas quoi"
 - **Prose :** Opus uniquement. Qualité dense, pas de pipeline agent-core.
 - **Langues :** Chaque skill est monolingue. DESIGN.md partagés en anglais.
 - **Structure :** Skills dans `plugins/<plugin>/skills/`. DESIGN.md dans
